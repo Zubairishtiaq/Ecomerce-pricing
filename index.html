@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #121212;
+      color: #fff;
+    }
+
+    .pricing-section {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .pricing-section h1 {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    .pricing-section p {
+      font-size: 17px;
+      margin-bottom: 50px;
+      color: #aaa;
+    }
+
+    .pricing-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .pricing-card {
+      background: #1e1e1e;
+      border-radius: 16px;
+      padding: 40px 30px;
+      width: 300px;
+      position: relative;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+      transition: all 0.4s ease;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 35px rgba(220, 38, 38, 0.5);
+      border-color: #dc2626;
+    }
+
+    .pricing-card h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #dc2626;
+    }
+
+    .pricing-price {
+      font-size: 26px;
+      margin: 15px 0;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .pricing-features {
+      text-align: left;
+      margin: 25px 0;
+      list-style: none;
+      padding: 0;
+    }
+
+    .pricing-features li {
+      margin: 12px 0;
+      padding-left: 25px;
+      position: relative;
+      font-size: 15px;
+      color: #ddd;
+    }
+
+    .pricing-features li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #dc2626;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      background: #dc2626;
+      color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #b91c1c;
+      box-shadow: 0 8px 20px rgba(220, 38, 38, 0.6);
+      transform: scale(1.05);
+    }
+
+    .featured {
+      border: 2px solid #dc2626;
+    }
+
+    .featured::after {
+      content: "POPULAR";
+      position: absolute;
+      top: 15px;
+      right: -40px;
+      background: #dc2626;
+      color: #fff;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 5px 50px;
+      transform: rotate(45deg);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .note {
+      margin-top: 60px;
+      font-size: 14px;
+      color: #bbb;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+    }
+
+    .note strong {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <section class="pricing-section">
+    <h1>Our Pricing Plans</h1>
+    <p>Choose the package that fits your business needs.</p>
+    <div class="pricing-container">
+      
+      <!-- Basic Plan -->
+      <div class="pricing-card">
+        <h2>Basic</h2>
+        <div class="pricing-price">Rs. 35,000 – 40,000</div>
+        <ul class="pricing-features">
+          <li>5 Pages Website</li>
+          <li>CMS Product Listing & Edit</li>
+          <li>Basic Pages SEO</li>
+          
+          <li>Payment Method Integration</li>
+          <li>1 Month Support</li>
+        </ul>
+        <a href="#" class="btn">Get Started</a>
+      </div>
+      
+      <!-- Standard Plan -->
+      <div class="pricing-card featured">
+        <h2>Standard</h2>
+        <div class="pricing-price">Rs. 60,000 – 70,000</div>
+        <ul class="pricing-features">
+          <li>7 Pages Website</li>
+          <li>CMS Product Listing & Edit</li>
+          <li>All Pages SEO</li>
+          
+          <li>Payment Method Integration</li>
+          <li>Discount Coupon System</li>
+          <li>Blog/News Section</li>
+          <li>2 Months Support</li>
+        </ul>
+        <a href="#" class="btn">Get Started</a>
+      </div>
+      
+      <!-- Premium Plan -->
+      <div class="pricing-card">
+        <h2>Premium</h2>
+        <div class="pricing-price">Rs. 80,000 – 100,000</div>
+        <ul class="pricing-features">
+          <li>10 Pages Website</li>
+          <li>Advanced CMS with Reports</li>
+          <li>All Pages SEO</li>
+         
+          <li>Payment Method Integration</li>
+          <li>WhatsApp Chat Integration</li>
+          <li>Advanced SEO Strategy</li>
+           <li>3 Months Support</li>
+        </ul>
+        <a href="#" class="btn">Get Started</a>
+      </div>
+
+    </div>
+    <div class="note">
+      <p><strong>Note:</strong> Domain, Hosting, and SSL are <strong>not included</strong> in the above prices.  
+      These must be purchased separately depending on the company and duration (1 year, 2 years, etc.).  
+      We will guide you on choosing the best provider as per your needs.</p>
+    </div>
+  </section>
+
+</body>
+</html>
